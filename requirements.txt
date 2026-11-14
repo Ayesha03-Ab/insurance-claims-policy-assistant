@@ -1,0 +1,27 @@
+# Data + search
+pandas
+tabulate
+rank-bm25
+qdrant-client
+sentence-transformers        # embeddings + cross-encoder reranker (downloads ~200 MB of models on first run)
+
+# Orchestration + LLM
+langgraph
+langchain-core
+langchain-openai             # Llama via OpenRouter (used when OPENROUTER_API_KEY is set)
+langchain-anthropic          # Claude (used only when ANTHROPIC_API_KEY is set)
+python-dotenv
+
+# API + UI
+fastapi
+uvicorn
+pydantic
+requests
+streamlit
+
+# Optional MCP server (works with mcp 1.x and 2.x)
+mcp
+
+# Tests
+pytest
+httpx
